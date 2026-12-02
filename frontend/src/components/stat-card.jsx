@@ -1,0 +1,9 @@
+import { Card, CardContent } from "@/components/ui/card";
+export function StatCard({ label, value }) {
+    return (<Card>
+      <CardContent className="p-5">
+        <p className="text-sm text-muted-foreground">{label}</p>
+        <p className="mt-1 text-2xl font-semibold tracking-tight">{value}</p>
+      </CardContent>
+    </Card>);
+}
